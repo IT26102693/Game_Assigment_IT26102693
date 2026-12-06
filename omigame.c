@@ -1,4 +1,4 @@
-#include<omi.h>
+#include"omi.h"
 
 int teamOf(int playerIdx);
 {
@@ -135,5 +135,5 @@ printf("Tean %d wins the deal and earns %d points\n",winTeam+1,points);
 sprintf(msg,"Deal outcome is Team %d wins and scores %d points",winTeam+1,points);
 logEvent(msg);
 }
-
+//test 1
 
