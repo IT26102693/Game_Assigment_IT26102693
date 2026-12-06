@@ -134,6 +134,82 @@ g->teamScore[winTeam]+=points;
 printf("Tean %d wins the deal and earns %d points\n",winTeam+1,points);
 sprintf(msg,"Deal outcome is Team %d wins and scores %d points",winTeam+1,points);
 logEvent(msg);
+sprintf(msg,"score update:Team 1 =%d, Team 2 =%d",g->teamScore[0],g->teamScore[1]);
+logEvent(msg);
+
 }
-//test 1
+
+void playDeal(Game *g)
+{
+	int 1;deckPos =0,selector,leader,winner;
+	char msg[200];
+
+	g->dealNumber++;
+	for (i=0;i<NUM_PLAYERS;i++)
+		g->tricksWon[0]=0;
+	        g->tricksWon[1]=0;
+
+		initializeDeck(g->deck);
+		shuffleDeck(g->deck);
+		selector=g->trumpSelector;
+		printf("\n   DEAL%d %s \n",g->dealNumber,g->specialDeal ?"(SPECIAL)":"");
+		displayScores(g);
+		sprintf(msg," Deal%d%s",g->dealNumber,g->specialDeal ? "(special)":"");
+		logEvent(msg);
+
+		dealCards(g->deck,g->players,&deckPos,4);
+
+		if (selector == HUMAN)
+		{
+			sortHand(&g->players[HUMAN]);
+			g->trumpSuit=selectTrumpHuman(&g->players[HUMAN]);
+		}
+		else
+		{
+                        g->trumpSuit=chooseTrumpComputer(&g->players[selector]);
+		}
+		printf("%s selects %s as trump\n",g->players[selector].name,suitName(g->trumpSuit));
+		sprintf(msg,"Trump selected by %s: %s",g->players[selector].name,suitName(g->trumpSuit));
+		logEvent(msg);
+
+	dealCards(g->deck,g->players,&deckPos,4);
+        for(i=0;i<NUM_PLAYERS;i++)
+        sortHand(&g->players[i]);
+
+		leader=selectr;
+	for (t=0;t<HAND_SIZE;t++)
+	{	
+        sprintf(msg,"Trick %d (led by %s)",t+1,g->players[leader].name);
+        logEvent(msg);
+        winner=playtrick(g,leader);
+        g->tricksWon[teamOf(winner)]++;
+        leader=winner;
+	}
+calculateScores(g);
+displayScores(g);
+g->trumpSelector=(selector+1)%NUM_PLAYERS;
+}
+
+
+
+void initializeGame(Game *g)
+{
+	int i;
+	g->teamScore[0]=g->teamScore[1]=0;
+	g->tricksWon[0]=g->tricksWon[1]=0;
+	g->dealNumber=0;
+	g->specialDeal=0;
+	g->trumpSelector= HUMAN;
+	g->trumpSuit= NO_SUIT;
+
+	sprintf(g->players[HUMAN].name,"Player1(You)");
+	sprintf(g->players[OPPONENT_1].name,"Player2(Computer Opponent 1)");
+	sprintf(g->players[PARTNER].name,"Player 3(Computer Partner)");
+	sprintf(g->players[OPPONENT_2].name,"Player 4(Computer Opponent 2)");
+	for(i=0;i<NUM_PLAYERS;i++)
+	{
+		g->players[i].team=teamOf(i);
+		g->players[i].cardCount=0;
+	}
+}
 
