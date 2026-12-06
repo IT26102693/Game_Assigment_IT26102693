@@ -95,5 +95,45 @@ int playTrick(game *g,int leader)
                         sprintf(msg, "Trick winner: %s (Team %d)", g->players[winner].name, teamOf(winner) + 1);
                         logEvent(msg);
                         return winner;
-}
+		}
+
 		
+void calculateScores(Game *g)
+{
+char msg[200];
+int winTeam,selectorTeam,points;
+sprintf(msg,"Deal %d tricks:Team 1 =%d,Team 2 = %d\n",g->dealNumber,g->tricksWon[0],g->tricksWon[1]);
+logEvent(msg);
+printf("\n Deal %d tricks: Team 1=%d, Team 2=%d\n",g->dealNumber,g->tricksWon[0],g->tricksWon[1]);
+
+if(g->tricksWon[0] == g->tricksWon[1])
+{
+	printf("The Deal is a DRAW!! The next deal is a special deal (2 points)\n");
+	logEvent("Deal outcome : DRAW - next deal is a special scoring deal");
+	g->specialDeal=1;
+        return:
+}
+
+winTeam=(g->tricksWon[0]>g->tricksWon[1])?0:1;
+selectorTeam=teamOf(g->trumpSelector);
+
+if(g->specialDeal)
+{
+	points=2;
+	g->specialDeal=0;
+}
+else if (winTeam == selectorTeam)
+{
+	points=1;
+}
+else
+{
+	points=2;
+}
+g->teamScore[winTeam]+=points;
+printf("Tean %d wins the deal and earns %d points\n",winTeam+1,points);
+sprintf(msg,"Deal outcome is Team %d wins and scores %d points",winTeam+1,points);
+logEvent(msg);
+}
+
+
