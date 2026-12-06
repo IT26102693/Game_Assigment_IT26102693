@@ -16,7 +16,7 @@ const char *rankName(int rank)
 void initializeDeck(Card deck[])
 {
 	int s, r, k =0;
-	for  (s=0;r<NUM_SUITS;s++)
+	for  (s=0;s<NUM_SUITS;s++)
 	{
 		for (r=0;r<NUM_RANKS;r++)
 		{
@@ -41,7 +41,7 @@ void shuffleDeck(Card deck[])
 	}
 }
 
-void dealCards(Card deack[],Player players[], int *deckPos, int perPlayer)
+void dealCards(Card deck[],Player players[], int *deckPos, int perPlayer)
 {
 	int c,p;
 	for (c=0; c<perPlayer;c++)
@@ -54,3 +54,8 @@ void dealCards(Card deack[],Player players[], int *deckPos, int perPlayer)
 		}
 	}
 }
+void cardToString(Card c, char *buf)
+{
+    sprintf(buf, "%s of %s", rankName(c.rank), suitName(c.suit));
+}
+

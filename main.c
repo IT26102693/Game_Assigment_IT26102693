@@ -5,7 +5,7 @@
 int main (void)
 {
 	Game game;
-	int wiinner;
+	int winner;
 	char msg[200];
 
 	srand((unsigned int)time(NULL));
@@ -29,7 +29,7 @@ int main (void)
 		printf("You lose the  game opponents won :(");
 	
 	sprintf(msg,"Match result is Team %d wins. Score  Team 1:%d , Team 2:%d",winner +1,game.teamScore[0],game.teamScore[1]);
-	logEvents(msg);
+	logEvent(msg);
 	printf("Game log is saved at %s\n",LOG_FILE);
 	return 0;
 }

@@ -1,0 +1,61 @@
+>>>>>>OMI GAME LOG <<<<<<
+match started
+--- Deal 1 ---
+Trump selected by Player 1 (You): Clubs
+Trick 1 (led by Player 1 (You))
+Play: Player 1 (You) plays A of Clubs
+Play: Player 2 (Computer Opponent 1) plays J of Clubs
+Play: Player 3 (Computer Partner) plays 8 of Clubs
+Play: Player 4 (Computer Opponent 2) plays 7 of Clubs
+Trick winner: Player 1 (You) (Team 1)
+Trick 2 (led by Player 1 (You))
+Play: Player 1 (You) plays A of Hearts
+Play: Player 2 (Computer Opponent 1) plays 10 of Hearts
+Play: Player 3 (Computer Partner) plays 7 of Hearts
+Play: Player 4 (Computer Opponent 2) plays 9 of Clubs
+Trick winner: Player 4 (Computer Opponent 2) (Team 2)
+Trick 3 (led by Player 4 (Computer Opponent 2))
+Play: Player 4 (Computer Opponent 2) plays K of Spades
+Play: Player 1 (You) plays 9 of Spades
+Play: Player 2 (Computer Opponent 1) plays A of Spades
+Play: Player 3 (Computer Partner) plays Q of Clubs
+Trick winner: Player 3 (Computer Partner) (Team 1)
+Trick 4 (led by Player 3 (Computer Partner))
+Play: Player 3 (Computer Partner) plays K of Hearts
+Play: Player 4 (Computer Opponent 2) plays 10 of Clubs
+Play: Player 1 (You) plays 8 of Hearts
+Play: Player 2 (Computer Opponent 1) plays 8 of Spades
+Trick winner: Player 4 (Computer Opponent 2) (Team 2)
+Trick 5 (led by Player 4 (Computer Opponent 2))
+Play: Player 4 (Computer Opponent 2) plays Q of Spades
+Play: Player 1 (You) plays 10 of Spades
+Play: Player 2 (Computer Opponent 1) plays K of Clubs
+Play: Player 3 (Computer Partner) plays 9 of Hearts
+Trick winner: Player 2 (Computer Opponent 1) (Team 2)
+Trick 6 (led by Player 2 (Computer Opponent 1))
+Play: Player 2 (Computer Opponent 1) plays A of Diamonds
+Play: Player 3 (Computer Partner) plays Q of Diamonds
+Play: Player 4 (Computer Opponent 2) plays 7 of Diamonds
+Play: Player 1 (You) plays 8 of Diamonds
+Trick winner: Player 2 (Computer Opponent 1) (Team 2)
+Trick 7 (led by Player 2 (Computer Opponent 1))
+Play: Player 2 (Computer Opponent 1) plays K of Diamonds
+Play: Player 3 (Computer Partner) plays J of Hearts
+Play: Player 4 (Computer Opponent 2) plays 9 of Diamonds
+Play: Player 1 (You) plays J of Diamonds
+Trick winner: Player 2 (Computer Opponent 1) (Team 2)
+Trick 8 (led by Player 2 (Computer Opponent 1))
+Play: Player 2 (Computer Opponent 1) plays 10 of Diamonds
+Play: Player 3 (Computer Partner) plays Q of Hearts
+Play: Player 4 (Computer Opponent 2) plays 7 of Spades
+Play: Player 1 (You) plays J of Spades
+Trick winner: Player 2 (Computer Opponent 1) (Team 2)
+Deal 1 tricks: Team 1 = 2, Team 2 = 6
+Deal outcome: Team 2 wins, +2 point(s)
+Score update: Team 1 = 0, Team 2 = 2
+--- Deal 2 ---
+Trump selected by Player 2 (Computer Opponent 1): Diamonds
+Trick 1 (led by Player 2 (Computer Opponent 1))
+Play: Player 2 (Computer Opponent 1) plays K of Diamonds
+Play: Player 3 (Computer Partner) plays A of Diamonds
+Play: Player 4 (Computer Opponent 2) plays Q of Diamonds
